@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository has moved.** The code of `ng-hub-ui-paginable` lives in [`hub-ui`](https://github.com/hub-env/hub-ui/tree/main/projects/paginable), with the other Hub UI packages. Issues and pull requests go there. The npm package is the same.
+
 # ng-hub-ui-paginable
 
 [Español](./README.es.md) | **English**
